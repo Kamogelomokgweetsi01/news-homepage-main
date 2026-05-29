@@ -1,0 +1,137 @@
+.body {
+    font-family:'Times New Roman', Times, serif ;
+    background-color: hsl(36, 100%, 99%) ;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8%;
+    margin-left: 3%;
+    margin-right: 6%;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: hsl(236, 13%, 42%);
+
+}
+
+nav a:hover {
+    background-color: hsl(5, 85%, 63%);
+    color: white;
+    border-radius: 10px;
+    padding: 5px 5px;
+}
+
+
+#img1 img {
+    margin-top: 3%;
+    height: 400px;
+    width: 1100px;
+    font-weight: 400px;
+    margin-left: 6%;
+}
+
+
+.box1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#innerbox {
+    border: 1px solid black;
+    background-color: hsl(240, 100%, 5%);
+    color: hsl(36, 100%, 99%);
+    margin-top: 1.8%;
+    text-align: left;
+    padding-left: 2%;
+    padding-bottom: 5%;
+    margin-right: 8%;
+    margin-left: 6%;
+    padding-right: 2%;
+}
+
+#innerbox h1 {
+    color: hsl(35, 77%, 62%);
+    text-align: left;
+    font-size: 60px;
+}
+
+#para p {
+    color: hsl(236, 13%, 42%);
+}
+
+
+
+
+.box2 {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 39%;
+    margin-top: -13%;
+    gap: 10%;
+}
+
+.box2 h1 {
+    font-size: 80px;
+    margin-left: 20%;
+    text-align: left;
+    margin-top: -6%;
+}
+
+.box2 p {
+    font-size: 25px;
+    margin-top: -6%;
+}
+
+.box2 button {
+    border: none;
+    height: 100px;
+    width: 300px;
+    font-size: 50px ;
+    background-color: hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+
+
+.box3 {
+    display: flex;
+    gap: 5rem;
+    margin-top: 2%;
+    margin-right: 15%;
+    padding-bottom: -50%;
+}
+
+.box3 img {
+    height: 300px;
+    margin-left: 6%;
+    margin-right: -3%;
+
+}
+
+#yididi {
+    margin-right: -10%;
+}
+
+
+#yididi h1{
+    color: hsl(5, 85%, 63%);
+    font-size: 50px;
+}
+
+#yididi h2 {
+    font-size: 25px;
+}
+
+#yididi p {
+    color: hsl(236, 13%, 42%);
+    font-size: 22px;
+}
